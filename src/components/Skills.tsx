@@ -11,7 +11,7 @@ export function Skills(){
                 {
                     SKILLS.map( (skill) =>(
                         <>
-                            <Badge key={skill.name} label={skill.name} icon={skill.icon} />
+                            <Badge key={skill.name} label={skill.name} icon={skill.icon} variant="secondary" />
                         </>
                     ))
                 }
@@ -19,3 +19,4 @@ export function Skills(){
         </View>
     )
 }
+

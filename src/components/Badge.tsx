@@ -11,7 +11,7 @@ const badgeVariants = cva(
         default: 'bg-gray-500 rounded-full',
         secondary: 'bg-none border border-gray-500 rounded',
       },
-    },
+    }, 
     defaultVariants: {
       variant: 'default',
     },
@@ -32,10 +32,10 @@ const badgeTextVariants = cva('font-medium text-center text-base', {
 
 export interface BadgeProps
   extends React.ComponentPropsWithoutRef<typeof View>,
-    VariantProps<typeof badgeVariants> {
+  VariantProps<typeof badgeVariants> {
   label: string;
   labelClasses?: string;
-  icon: ImageProps 
+  icon: ImageProps
 }
 function Badge({
   label,
@@ -47,7 +47,7 @@ function Badge({
 }: BadgeProps) {
   return (
     <View className={cn(badgeVariants({ variant }), className)} {...props}>
-      <Image source={icon} className='w-5 h-5'/>
+      <Image source={icon} className='w-5 h-5' />
       <Text className={cn(badgeTextVariants({ variant }), labelClasses)}>
         {label}
       </Text>

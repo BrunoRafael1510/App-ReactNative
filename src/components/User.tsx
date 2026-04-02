@@ -10,10 +10,10 @@ export function User(){
                 <AvatarFallback>FJS</AvatarFallback>
             </Avatar>
             <Text className="text-white font-bold text-2xl mt-4">
-                Fernando J Silva
+                Bruno Rafael
             </Text>
             <Text className="text-gray-400 text-lg">
-                @fernandojsilvasenac
+                @BrunoRafael1510
             </Text>
         </View>
     )
